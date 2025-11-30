@@ -37,12 +37,13 @@ The **AI Research Assistant** is an advanced multi-agent system that transforms 
 - Export and download capabilities
 
 ### Quick Start
+```cmd
 git clone https://github.com/Sakshisharma1616/ai-research-assistant
 cd ai-research-assistant
 pip install -r requirements.txt
 echo "GOOGLE_API_KEY=your_api_key_here" > .env
 streamlit run ui/streamlit_app.py
-
+```
 
 ## 🚀 How to Run
 
