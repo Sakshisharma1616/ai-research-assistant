@@ -1,0 +1,31 @@
+{
+  "query": "Blockchain in Healthcare",
+  "category": "Medical/Health",
+  "timestamp": "2025-11-30T12:23:53.618707",
+  "sources_count": 4,
+  "contradictions_count": 0,
+  "hypotheses_count": 3,
+  "insights_count": 3,
+  "knowledge_graph_stats": {
+    "total_concepts": 50,
+    "total_relationships": 2,
+    "graph_density": 0,
+    "central_concepts": [
+      "Blockchain In Healthcare",
+      "Textit",
+      "Trackability",
+      "Decentralization",
+      "Simulation",
+      "The Fast Developing Industrial Internet Of Things",
+      "Iiot",
+      "Technologies Provide",
+      "Promising Opportunity To Build Large",
+      "Scale Systems To Connect Numerous Heterogeneous Devices Into The Internet"
+    ]
+  },
+  "quality_metrics": {
+    "source_diversity": 1,
+    "avg_credibility": 0.7,
+    "contradiction_rate": 0.0
+  }
+}
