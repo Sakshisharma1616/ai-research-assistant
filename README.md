@@ -198,8 +198,7 @@ python enhanced_pipeline.py
 
 ## 📁 Project Structure
 
-``` cmd
-AI-Research-Assistant/
+``` AI-Research-Assistant/
 ├── agents/                     # AI agent modules
 │   ├── research_agent.py      # Web search and data extraction
 │   ├── summarizer_agent.py    # AI-powered summarization
